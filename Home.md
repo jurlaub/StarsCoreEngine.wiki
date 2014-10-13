@@ -9,6 +9,7 @@ Links:
 * [Stars AutoHost Forum](http://starsautohost.org/sahforum2/)
   - the Academy and the Bar for specific stars info
 * [Stars Wiki](http://wiki.starsautohost.org/wiki/Main_Page)
+  - for order of events and other information
 
 
 

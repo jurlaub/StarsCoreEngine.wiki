@@ -1,6 +1,6 @@
 Milestones:
 
-1. [ ] Setup project and project definition
+1. * [ ] Setup project and project definition
 1. Basic Core Engine Structure - “Assemble the essential outline”
   * Core Space Objects are created when a universe is generated
   * Stars Core Engine Overall Architecture

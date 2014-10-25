@@ -15,7 +15,9 @@ This list seems more actionable:
 1. Place player HW Space Objects
 1. Generate Universe/Game from cmd line using player data files
 1. Establish game engine turn generation by year. (Follows Order of Events)
-1. Update player.x (.m?) files at end of turn generation
+  * Pickle functions use [Python 3.4 12.3 shelve module](https://docs.python.org/3.4/library/shelve.html#module-shelve) to test for current game year? 
+1. Update player.x (.m?) files at end of turn generation 
+  * Use [Python 3.4 19.2 JSON](https://docs.python.org/3.4/library/json.html#module-json)?
 1. Player colonized planets (currently hw) pop growth by year
 1. Player resources by colonized planet and total
 1. Generate Game Turn generation from cmd line (default = 1; or by n turns) 

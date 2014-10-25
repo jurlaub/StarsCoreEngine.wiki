@@ -2,7 +2,7 @@
 
 1. - [x] Setup project and project definition
 1. Basic Core Engine Structure - “Assemble the essential outline”
-  * Core Space Objects are created when a universe is generated
+  * Core Space Objects(Planets) are created when a universe is generated
   * Stars Core Engine Overall Architecture
   * Game Setup Flow
   * Order of Events Skeleton/Outline

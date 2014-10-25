@@ -1,8 +1,8 @@
 This list seems more actionable:
 
-1. Capture standard universe data and add to game dictionary 
-  * universe_data captures a dictionary of standard dictionary
-1. Create Universe Space Objects (Planets) from universe data
+1. [x] Capture standard universe data and add to game dictionary 
+  * [x] universe_data captures a dictionary of standard dictionary
+1. [x] Create Universe Space Objects (Planets) from universe data
 1. Pickle universe data to and from file 
 1. Generate Universe/game from cmd line to .hst file
 1. Generate Universe/game from cmd line using a settings file (setup?)

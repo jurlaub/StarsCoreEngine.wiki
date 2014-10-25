@@ -1,0 +1,42 @@
+This list seems more actionable:
+
+1. Capture standard universe data and add to game dictionary 
+  * universe_data captures a dictionary of standard dictionary
+1. Create Universe Space Objects (Planets) from universe data
+1. Pickle universe data to and from file 
+1. Generate Universe/game from cmd line to .hst file
+1. Generate Universe/game from cmd line using a settings file (setup?)
+  *  at first trust the game host to correctly format the game settings file
+  *  Future versions would include data validation matched against the game standard
+    * validate that a key in the file exists in the standard. 
+    *  validate that a value follows the format 
+1. Capture player data and add to game dictionary
+1. Setup player HW Space Objects
+1. Place player HW Space Objects
+1. Generate Universe/Game from cmd line using player data files
+1. Establish game engine turn generation by year. (Follows Order of Events)
+1. Update player.x (.m?) files at end of turn generation
+1. Player colonized planets (currently hw) pop growth by year
+1. Player resources by colonized planet and total
+1. Generate Game Turn generation from cmd line (default = 1; or by n turns) 
+1. Game files and Player turn files only updated 1x at end of n turns. (upper bound? turn safety?)
+1. Capture Victory Conditions(VC) from game start data and add to game dictionary
+1. Generate Player VC resource and planet data from Colonized planet list 
+1. Display VC for game from cmd line
+1. Capture Tech tree from game start
+1. Capture player tech tree variation 
+1. Player starting tech levels based on race/game startup file
+1. Player tech research by year setting 
+1. Player tech research gain by year 
+1. Generate Player Tech gain by year and update VC condition
+1. Player tech level research orders (order in which to gain tech if enough resources are dedicated)
+1. generate generic starting fleet
+1. generate fleet movement by year
+1. generate player specific starting fleet from race/game setup file
+1. use player orders for fleets to generate player turns/movement
+1. player starting scanning tech
+1. add to player turn file - scanned data
+
+
+
+1. Player production queue (space object based. do not limit to planet only) data / dictionary?

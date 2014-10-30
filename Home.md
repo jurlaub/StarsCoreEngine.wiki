@@ -4,13 +4,10 @@ Goal: “To ensure that the essence of Stars! can be extended and played by futu
 
 * [Technology Assistance](https://github.com/jurlaub/StarsCoreEngine/wiki/Technology)
 * [Milestones](https://github.com/jurlaub/StarsCoreEngine/wiki/Milestones) vs [The other list](https://github.com/jurlaub/StarsCoreEngine/wiki/The-other-list)
-* [Original Structure] (https://docs.google.com/drawings/d/1Y_DbDk0Ab0cq1wZ4n2OZRRpVPtytGOm31sc7rHeG9IU/edit?usp=sharing)
+* [Internal StarsCoreEngine Structure] (https://docs.google.com/drawings/d/1rE61lFW4LO713llX9rlSGZ4sUVmTcOb8_4Co501PzH0/edit?usp=sharing)
 
-https://docs.google.com/drawings/d/1rE61lFW4LO713llX9rlSGZ4sUVmTcOb8_4Co501PzH0/edit?usp=sharing
 
-![Stars Core Engine: internal structure](https://docs.google.com/drawings/d/1rE61lFW4LO713llX9rlSGZ4sUVmTcOb8_4Co501PzH0/edit?usp=sharing)
-
-![Overall Stars game that includes Stars Core Engine](https://docs.google.com/drawings/d/1aE9Fp3Aul-DSjEzRmPvZQcCKjugAvtQSQ83G45UGQnA/edit?usp=sharing)
+[Possible Game Structure](https://docs.google.com/drawings/d/1aE9Fp3Aul-DSjEzRmPvZQcCKjugAvtQSQ83G45UGQnA/edit?usp=sharing)
 
 
 

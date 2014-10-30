@@ -2,15 +2,15 @@
 
 1. - [x] Setup project and project definition
 1. Basic Core Engine Structure - “Assemble the essential outline”
-  * Core Space Objects(Planets) are created when a universe is generated
+  * [x] Core Space Objects(Planets) are created when a universe is generated
   * Stars Core Engine Overall Architecture
-  * Game Setup Flow
+  * [x] Game Setup Flow
   * Order of Events Skeleton/Outline
   * Game Turn Generation Skeleton/Outline
   * Basic player module can be created at universe start
   * Basic Standard Technology Template
   * Basic production queue
-1. Core Planets (Habitable, Empty)
+1. Core Planets (Habitable, Empty, etc)
 1. Core Technology
   * Define how players interact with the Shared Technology Tree
   * Player tech level gain through research

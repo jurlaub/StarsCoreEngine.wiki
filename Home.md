@@ -16,7 +16,7 @@ Welcome to the StarsCoreEngine wiki!
 ---
 
 
-Diagrams:
+## Diagrams:
 * [Internal Stars Core Engine Structure] (https://docs.google.com/drawings/d/1rE61lFW4LO713llX9rlSGZ4sUVmTcOb8_4Co501PzH0/edit?usp=sharing)
 * [Possible Game Structure that includes Stars Core Engine](https://docs.google.com/drawings/d/1aE9Fp3Aul-DSjEzRmPvZQcCKjugAvtQSQ83G45UGQnA/edit?usp=sharing)
 
@@ -24,7 +24,7 @@ Diagrams:
 ---
 
 
-Links:
+## Links:
 * [Stars AutoHost Forum](http://starsautohost.org/sahforum2/)
   - the Academy and the Bar for specific stars info
 * [Stars Wiki](http://wiki.starsautohost.org/wiki/Main_Page)

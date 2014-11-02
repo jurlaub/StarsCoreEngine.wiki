@@ -8,7 +8,7 @@
   * Game Setup from setup file
   * Order of Events Skeleton/Outline
   * Game Turn Generation Skeleton/Outline
-  * Basic player module created at universe start
+1. Basic player module created at universe start
 1. Basic Standard Technology Template
 1. Basic production queue
 1. Core Planets (Habitable, Empty, etc)

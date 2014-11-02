@@ -5,13 +5,6 @@
 * [Milestones](https://github.com/jurlaub/StarsCoreEngine/wiki/Milestones) vs [The other list](https://github.com/jurlaub/StarsCoreEngine/wiki/The-other-list)
 
 ---
-## For future consideration:
-* [Resources for Later](https://github.com/jurlaub/StarsCoreEngine/wiki/LaterResources)
-
-
-
----
-
 
 ## Diagrams:
 * [Internal Stars Core Engine Structure] (https://docs.google.com/drawings/d/1rE61lFW4LO713llX9rlSGZ4sUVmTcOb8_4Co501PzH0/edit?usp=sharing)
@@ -26,3 +19,10 @@
   - the Academy and the Bar for specific stars info
 * [Stars Wiki](http://wiki.starsautohost.org/wiki/Main_Page)
   - for order of events and other information
+
+
+--- 
+## For future consideration:
+* [Resources for Later](https://github.com/jurlaub/StarsCoreEngine/wiki/LaterResources)
+
+---

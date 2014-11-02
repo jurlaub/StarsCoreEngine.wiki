@@ -1,7 +1,7 @@
-# Resources/Links to be Saved for Later
+### Resources/Links to be Saved for Later
 
 
-## Custom Setup
+#### Custom Setup
 JSON, Tuples, & Python
 > ---- json != tuples -----
 >    json does not handle tuples. If tuples are needed to be saved - consider a 

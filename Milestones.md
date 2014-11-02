@@ -5,11 +5,12 @@
   * [x] Core Space Objects(Planets) are created when a universe is generated
   * Stars Core Engine Overall Architecture
   * [x] Game Setup Flow
+  * Game Setup from setup file
   * Order of Events Skeleton/Outline
   * Game Turn Generation Skeleton/Outline
-  * Basic player module can be created at universe start
-  * Basic Standard Technology Template
-  * Basic production queue
+  * Basic player module created at universe start
+1. Basic Standard Technology Template
+1. Basic production queue
 1. Core Planets (Habitable, Empty, etc)
 1. Core Technology
   * Define how players interact with the Shared Technology Tree

@@ -7,9 +7,9 @@ This list seems more actionable:
 1. [x] Generate Universe/game from cmd line to .hst file
 1. [x] Generate Universe/game from cmd line using a settings file (setup?)
   *  [x] at first trust the game host to correctly format the game settings file
-  *  [] Future versions would include data validation matched against the game standard
-    * [] validate that a key in the file exists in the standard. 
-    * [] validate that a value follows the format 
+  *  [ ] Future versions would include data validation matched against the game standard
+    * [ ] validate that a key in the file exists in the standard. 
+    * [ ] validate that a value follows the format 
 1. Capture player data and add to game dictionary
 1. Setup player HW Space Objects
 1. Place player HW Space Objects

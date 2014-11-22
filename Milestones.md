@@ -5,7 +5,7 @@
   * [x] Core Space Objects(Planets) are created when a universe is generated
   * Stars Core Engine Overall Architecture
   * [x] Game Setup Flow
-  * Game Setup from setup file
+  * [x] Game Setup from setup file
   * Order of Events Skeleton/Outline
   * Game Turn Generation Skeleton/Outline
 1. Basic player module created at universe start

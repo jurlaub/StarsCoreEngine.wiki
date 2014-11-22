@@ -10,7 +10,8 @@ This list seems more actionable:
   *  [ ] Future versions would include data validation matched against the game standard
     * [ ] validate that a key in the file exists in the standard. 
     * [ ] validate that a value follows the format 
-1. Capture player data and add to game dictionary
+1. [x] Capture race data in a player object and add to game dictionary
+1. Clarify RaceData object structure
 1. Setup player HW Space Objects
 1. Place player HW Space Objects
 1. Generate Universe/Game from cmd line using player data files

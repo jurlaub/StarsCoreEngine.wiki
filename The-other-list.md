@@ -12,18 +12,25 @@ This list seems more actionable:
     * [ ] validate that a value follows the format 
 1. [x] Capture race data in a player object and add to game dictionary
 1. [x] Clarify RaceData object structure
-1. Setup player HW Space Object
-1. Place player HW Space Objects
-1. Generate Universe/Game from cmd line using player data files
+1. [x] Setup player HW Space Object
+  1. [x] During Player Setup, HW is generated. 
+  1. HW minConc + surface Min values are identical for each player
+  1. [x] HW is a Colonized Planet Space Object
+  1. [x] HW is added to the universe Space Objects
+  1. HW cannot be too close to existing Space Objects
+  1. [x] HW is added the Colonized list housed in Player area
+1. Player colonized planets (currently hw) pop growth by year
+1. Player resources by colonized planet and total
+1. Generate .xy file (JSON)
+1. Setup Order of Events Controller Module
+
 1. Establish game engine turn generation by year. (Follows Order of Events)
   * Pickle functions use [Python 3.4 12.3 shelve module](https://docs.python.org/3.4/library/shelve.html#module-shelve) to test for current game year? 
 1. Update player.x (.m?) files at end of turn generation 
   * Use [Python 3.4 19.2 JSON](https://docs.python.org/3.4/library/json.html#module-json)?
-1. Player colonized planets (currently hw) pop growth by year
-1. Player resources by colonized planet and total
 1. Generate Game Turn generation from cmd line (default = 1; or by n turns) 
 1. Game files and Player turn files only updated 1x at end of n turns. (upper bound? turn safety?)
-1. Capture Victory Conditions(VC) from game start data and add to game dictionary
+1. Basic VC in Template file
 1. Generate Player VC resource and planet data from Colonized planet list 
 1. Display VC for game from cmd line
 1. Capture Tech tree from game start
@@ -33,13 +40,19 @@ This list seems more actionable:
 1. Player tech research gain by year 
 1. Generate Player Tech gain by year and update VC condition
 1. Player tech level research orders (order in which to gain tech if enough resources are dedicated)
+1. Generate Custom Player Data Files (.r1)
+1. Generate Universe/Game from cmd line using player .r1 data files
+1. Place player HW Space Objects
+  * Method to modify planet (x,y). 
+  * Method to adjust HW locations
+  * Any adjustments to (x,y) should be handled smoothly. (fleets are in proper position.)
 1. generate generic starting fleet
 1. generate fleet movement by year
 1. generate player specific starting fleet from race/game setup file
 1. use player orders for fleets to generate player turns/movement
 1. player starting scanning tech
 1. add to player turn file - scanned data
-
+1. Capture Victory Conditions(VC) from game start data and add to game dictionary
 
 
 1. Player production queue (space object based. do not limit to planet only) data / dictionary?

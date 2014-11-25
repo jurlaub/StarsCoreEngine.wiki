@@ -20,7 +20,7 @@ This list seems more actionable:
   1. HW cannot be too close to existing Space Objects
   1. [x] HW is added the Colonized list housed in Player area
 1. [x] Player colonized planets (currently hw) pop growth by year
-1. [x] Colonized planet total resources
+1. [x] Colonized planet total resources (basic, factories not included)
 1. Generate .xy file (JSON)
 1. Setup Order of Events Controller Module
 

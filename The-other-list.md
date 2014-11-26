@@ -21,7 +21,7 @@ This list seems more actionable:
   1. [x] HW is added the Colonized list housed in Player area
 1. [x] Player colonized planets (currently hw) pop growth by year
 1. [x] Colonized planet total resources (basic, factories not included)
-1. Generate .xy file (JSON)
+1. [x] Generate .xy file (JSON)
 1. Setup Order of Events Controller Module
 
 1. Establish game engine turn generation by year. (Follows Order of Events)

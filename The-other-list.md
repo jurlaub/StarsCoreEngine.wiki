@@ -30,9 +30,6 @@ This list seems more actionable:
   * Use [Python 3.4 19.2 JSON](https://docs.python.org/3.4/library/json.html#module-json)?
 1. Generate Game Turn generation from cmd line (default = 1; or by n turns) 
 1. Game files and Player turn files only updated 1x at end of n turns. (upper bound? turn safety?)
-1. Basic VC in Template file
-1. Generate Player VC resource and planet data from Colonized planet list 
-1. Display VC for game from cmd line
 1. Capture Tech tree from game start
 1. Capture player tech tree variation 
 1. Player starting tech levels based on race/game startup file
@@ -52,7 +49,14 @@ This list seems more actionable:
 1. use player orders for fleets to generate player turns/movement
 1. player starting scanning tech
 1. add to player turn file - scanned data
+1. Basic VC in Template file
+  1. .xy file captures the VC used in game
+  1. total values and conditions for game
 1. Capture Victory Conditions(VC) from game start data and add to game dictionary
-
+1. Generate Player VC resource and planet data from Colonized planet list 
+  1. .m files capture the report of VC
+  1. each player has dictionary of values 
+  1. ‘summary’ dictionary - capturing who has the highest value for each category?
+1. Display VC for game from cmd line
 
 1. Player production queue (space object based. do not limit to planet only) data / dictionary?

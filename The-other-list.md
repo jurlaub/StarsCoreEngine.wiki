@@ -30,7 +30,7 @@ This list seems more actionable:
 1. [x] Generate Game Turn generation from cmd line (default = 1; or by n turns) 
 1. [x] Game files and Player turn files only updated 1x at end of n turns. (upper bound? turn safety?)
 1. Capture Tech tree from game start
-1. Capture player tech tree variation 
+1. Capture game tech tree variation 
 1. Player starting tech levels based on race/game startup file
 1. Player tech research by year setting 
 1. Player tech research gain by year 

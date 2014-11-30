@@ -28,7 +28,7 @@ This list seems more actionable:
   * Pickle functions use [Python 3.4 12.3 shelve module](https://docs.python.org/3.4/library/shelve.html#module-shelve) to test for current game year? 
 1. Update player.x (.m?) files at end of turn generation 
   * Use [Python 3.4 19.2 JSON](https://docs.python.org/3.4/library/json.html#module-json)?
-1. Generate Game Turn generation from cmd line (default = 1; or by n turns) 
+1. [x] Generate Game Turn generation from cmd line (default = 1; or by n turns) 
 1. Game files and Player turn files only updated 1x at end of n turns. (upper bound? turn safety?)
 1. Capture Tech tree from game start
 1. Capture player tech tree variation 

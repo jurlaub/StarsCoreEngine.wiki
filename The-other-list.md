@@ -26,8 +26,7 @@ This list seems more actionable:
 
 1. [x] Establish game engine turn generation by year. (Follows Order of Events)
   * Pickle functions use [Python 3.4 12.3 shelve module](https://docs.python.org/3.4/library/shelve.html#module-shelve) to test for current game year? 
-1. Update player.x (.m?) files at end of turn generation 
-  * Use [Python 3.4 19.2 JSON](https://docs.python.org/3.4/library/json.html#module-json)?
+
 1. [x] Generate Game Turn generation from cmd line (default = 1; or by n turns) 
 1. [x] Game files and Player turn files only updated 1x at end of n turns. (upper bound? turn safety?)
 1. Capture Tech tree from game start
@@ -58,5 +57,7 @@ This list seems more actionable:
   1. each player has dictionary of values 
   1. ‘summary’ dictionary - capturing who has the highest value for each category?
 1. Display VC for game from cmd line
+1. Update player.m files at end of turn generation 
+  * Use [Python 3.4 19.2 JSON](https://docs.python.org/3.4/library/json.html#module-json)?
 
 1. Player production queue (space object based. do not limit to planet only) data / dictionary?

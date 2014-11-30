@@ -22,9 +22,9 @@ This list seems more actionable:
 1. [x] Player colonized planets (currently hw) pop growth by year
 1. [x] Colonized planet total resources (basic, factories not included)
 1. [x] Generate .xy file (JSON)
-1. Setup Order of Events Controller Module
+1. [x] Setup Order of Events Controller Module
 
-1. Establish game engine turn generation by year. (Follows Order of Events)
+1. [x] Establish game engine turn generation by year. (Follows Order of Events)
   * Pickle functions use [Python 3.4 12.3 shelve module](https://docs.python.org/3.4/library/shelve.html#module-shelve) to test for current game year? 
 1. Update player.x (.m?) files at end of turn generation 
   * Use [Python 3.4 19.2 JSON](https://docs.python.org/3.4/library/json.html#module-json)?

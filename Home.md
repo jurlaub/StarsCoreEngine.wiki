@@ -4,6 +4,9 @@
 * [Technology Assistance](https://github.com/jurlaub/StarsCoreEngine/wiki/Technology)
 * [Milestones](https://github.com/jurlaub/StarsCoreEngine/wiki/Milestones) vs [The other list](https://github.com/jurlaub/StarsCoreEngine/wiki/The-other-list)
 
+---
+
+## Structure:
 * [DataTransfer to/from clients](https://github.com/jurlaub/StarsCoreEngine/wiki/DataTransfer)
 
 * OrderOfEvents

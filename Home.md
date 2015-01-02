@@ -12,6 +12,8 @@
 * [OrderOfEvents](https://github.com/jurlaub/StarsCoreEngine/wiki/OrderOfEvents)
   * [Battle](https://github.com/jurlaub/StarsCoreEngine/wiki/Battle)
 
+* [CommandLine](https://github.com/jurlaub/StarsCoreEngine/wiki/CommandLine)
+
 ---
 
 ## Diagrams:

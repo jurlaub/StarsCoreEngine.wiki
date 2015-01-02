@@ -9,16 +9,16 @@
   * [x] Game Turn Generation Skeleton/Outline
 1. [x] Basic player module created at universe start
 1. Basic Standard Technology Template
+  * Define how players interact with the Shared Technology Tree
 1. Basic production queue
 1. Core Planets (Habitable, Empty, etc)
 1. Core Technology
-  * Define how players interact with the Shared Technology Tree
   * Player tech level gain through research
 1. Core Fleet 
   * Basic Ships Designed from starting Tech tree
-  * Fleet composed of 1 or more constructed ship design
+  * Fleet composed of 1 or more constructed ship design - Tokens
   * Fleet can move through space
-  * Basic Fleet stats
+  * Basic Fleet stats 
 1. Core Production
   * Production Queues by owning player’s Production enabled space objects
   * Planet based production Queues can build planetary items

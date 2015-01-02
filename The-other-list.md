@@ -31,6 +31,8 @@ This list seems more actionable:
 1. [x] Game files and Player turn files only updated 1x at end of n turns. (upper bound? turn safety?)
 1. Capture Tech tree from game start
 1. Capture game tech tree variation 
+  1. (custom tech tree option - saved in JSON file) 
+  1. combine any customization with tech tree
 1. Player starting tech levels based on race/game startup file
 1. Player tech research by year setting 
 1. Player tech research gain by year 
@@ -43,8 +45,10 @@ This list seems more actionable:
   * Method to adjust HW locations
   * Any adjustments to (x,y) should be handled smoothly. (fleets are in proper position.)
 1. generate generic starting fleet
+  1. fleet Unique Identifier (globally unique) that can simply identify fleet owner
 1. generate fleet movement by year
 1. generate player specific starting fleet from race/game setup file
+  1. using predefined ship design
 1. use player orders for fleets to generate player turns/movement
 1. player starting scanning tech
 1. add to player turn file - scanned data

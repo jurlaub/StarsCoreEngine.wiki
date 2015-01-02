@@ -7,11 +7,11 @@
 ---
 
 ## Structure:
-* [DataTransfer to/from clients](https://github.com/jurlaub/StarsCoreEngine/wiki/DataTransfer)
-* [OrderOfEvents](https://github.com/jurlaub/StarsCoreEngine/wiki/OrderOfEvents)
-  * [Battle](https://github.com/jurlaub/StarsCoreEngine/wiki/Battle)
-* [CommandLine](https://github.com/jurlaub/StarsCoreEngine/wiki/CommandLine)
-* [CustomSetup](https://github.com/jurlaub/StarsCoreEngine/wiki/CustomSetup)
+* [Data Transfer to/from Clients](https://github.com/jurlaub/StarsCoreEngine/wiki/DataTransfer)
+* [Order Of Events](https://github.com/jurlaub/StarsCoreEngine/wiki/OrderOfEvents)
+  * [Battle Board](https://github.com/jurlaub/StarsCoreEngine/wiki/Battle)
+* [Command Line Options](https://github.com/jurlaub/StarsCoreEngine/wiki/CommandLine)
+* [Custom Setup Options](https://github.com/jurlaub/StarsCoreEngine/wiki/CustomSetup)
 
 ---
 

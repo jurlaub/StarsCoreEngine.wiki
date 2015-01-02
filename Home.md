@@ -13,6 +13,7 @@
   * [Battle](https://github.com/jurlaub/StarsCoreEngine/wiki/Battle)
 
 * [CommandLine](https://github.com/jurlaub/StarsCoreEngine/wiki/CommandLine)
+* [CustomSetup](https://github.com/jurlaub/StarsCoreEngine/wiki/CustomSetup)
 
 ---
 

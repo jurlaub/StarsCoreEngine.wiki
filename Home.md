@@ -9,7 +9,7 @@
 ## Structure:
 * [DataTransfer to/from clients](https://github.com/jurlaub/StarsCoreEngine/wiki/DataTransfer)
 
-* OrderOfEvents
+* [OrderOfEvents](https://github.com/jurlaub/StarsCoreEngine/wiki/OrderOfEvents)
   * [Battle](https://github.com/jurlaub/StarsCoreEngine/wiki/Battle)
 
 ---

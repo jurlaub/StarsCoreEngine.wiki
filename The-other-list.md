@@ -35,16 +35,16 @@ This list seems more actionable:
 
   
 1. **(ju currently working on)** Cleaning up Player object  
+1. **(on deck)** generate generic starting fleet
+  1. **(on deck)**fleet Unique Identifier (globally unique) that can simply identify fleet owner
+  1. starting fleet objects for player in standard template
+1. generate fleet movement by year
+
 1. Player starting tech levels based on race/game startup file
 1. Player tech research by year setting 
 1. Player tech research gain by year 
 1. Player tech level research orders (order in which to gain tech if enough resources are dedicated)
 
-1. generate generic starting fleet
-  1. fleet Unique Identifier (globally unique) that can simply identify fleet owner
-  1. starting fleet objects for player in standard template
-
-1. generate fleet movement by year
 1. generate player specific starting fleet from race/game setup file
   1. using predefined ship design
 1. use player orders for fleets to generate player turns/movement

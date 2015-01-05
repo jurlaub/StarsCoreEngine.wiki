@@ -30,10 +30,11 @@ This list seems more actionable:
 1. [x] Capture Tech tree from game start
 1. [x] Capture game tech tree variation 
   1. [x] (custom tech tree option - saved in JSON file) 
-  1. [x] combine any customization with tech tree
-1. [x] .xy file captures tech tree (standard or custom)
----
-1. **(ju currently working on)** Cleaning up Player object
+  1. [x] combine any customization with tech tree  
+1. [x] .xy file captures tech tree (standard or custom)  
+
+  
+1. **(ju currently working on)** Cleaning up Player object  
 1. Player starting tech levels based on race/game startup file
 1. Player tech research by year setting 
 1. Player tech research gain by year 

@@ -12,12 +12,14 @@
   * [Battle Board](https://github.com/jurlaub/StarsCoreEngine/wiki/Battle)
 * [Command Line Options](https://github.com/jurlaub/StarsCoreEngine/wiki/CommandLine)
 * [Custom Setup Options](https://github.com/jurlaub/StarsCoreEngine/wiki/CustomSetup)
+  
+---  
 
----
-
-## Diagrams:
-* [Internal Stars Core Engine Structure] (https://docs.google.com/drawings/d/1rE61lFW4LO713llX9rlSGZ4sUVmTcOb8_4Co501PzH0/edit?usp=sharing)
-* [Possible Game Structure that includes Stars Core Engine](https://docs.google.com/drawings/d/1aE9Fp3Aul-DSjEzRmPvZQcCKjugAvtQSQ83G45UGQnA/edit?usp=sharing)
+## Diagrams:  
+* [Object Inheritance](https://docs.google.com/drawings/d/1yL6nYDkCPafbsbJY0jreaKzPb1zfNLJQuAxSHbmPFhI/edit?usp=sharing)  
+* [(NEW - v3) Internal Stars Core Engine Structure](https://docs.google.com/drawings/d/1SYeF5Nqv9q2Qbz7fi8CSOla2k0hb4tVKVT_i5oyf0yw/edit?usp=sharing)  
+* [(OLD - v2) Internal Stars Core Engine Structure] (https://docs.google.com/drawings/d/1rE61lFW4LO713llX9rlSGZ4sUVmTcOb8_4Co501PzH0/edit?usp=sharing)  
+* [Possible Game Structure that includes Stars Core Engine](https://docs.google.com/drawings/d/1aE9Fp3Aul-DSjEzRmPvZQcCKjugAvtQSQ83G45UGQnA/edit?usp=sharing)   
 
 
 ---

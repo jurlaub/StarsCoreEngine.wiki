@@ -32,18 +32,19 @@ This list seems more actionable:
   1. [x] (custom tech tree option - saved in JSON file) 
   1. [x] combine any customization with tech tree  
 1. [x] .xy file captures tech tree (standard or custom)  
+1. [x] Defined Research Object and structure - Rough 'skeleton'  
+1. [x] Defined ProductionQ structure - Rough 'skeleton'  
+1. [x] Cleaning up Player object  
 
-  
-1. **(ju currently working on)** Cleaning up Player object  
-1. **(on deck)** generate generic starting fleet
+1. **(ju currently working on)** generate generic starting fleet
   1. **(on deck)**fleet Unique Identifier (globally unique) that can simply identify fleet owner
   1. starting fleet objects for player in standard template
 1. generate fleet movement by year
 
-1. Player starting tech levels based on race/game startup file
+1. [x] Player starting tech levels based on race/game startup file
 1. Player tech research by year setting 
 1. Player tech research gain by year 
-1. Player tech level research orders (order in which to gain tech if enough resources are dedicated)
+1. [x] Player tech level research orders (order in which to gain tech if enough resources are dedicated)
 
 1. generate player specific starting fleet from race/game setup file
   1. using predefined ship design
@@ -52,7 +53,7 @@ This list seems more actionable:
   1. Define orders location in player object (perhaps an orders object) 
 1. Update player.m files at end of turn generation 
   * Use [Python 3.4 19.2 JSON](https://docs.python.org/3.4/library/json.html#module-json)?
-1. Player production queue (space object based. do not limit to planet only) data / dictionary?
+1. [x] **Design Completed** Player production queue (space object based. do not limit to planet only) data / dictionary?
 1. player starting scanning tech
 1. add to player turn file - scanned data
 1. Basic VC in Template file

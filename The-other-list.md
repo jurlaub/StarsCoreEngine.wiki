@@ -36,7 +36,8 @@ This list seems more actionable:
 1. [x] Defined ProductionQ structure - Rough 'skeleton'  
 1. [x] Cleaning up Player object  
 
-1. **(ju currently working on)** generate generic starting fleet
+1. **(ju currently working on)** Flow from .x file ShipDesign => generates a new ShipDesign object => creating a token object and generating a fleet; the same flow except source from the game start template
+1. **(on deck)** generate generic starting fleet
   1. **(on deck)**fleet Unique Identifier (globally unique) that can simply identify fleet owner
   1. starting fleet objects for player in standard template
 1. generate fleet movement by year

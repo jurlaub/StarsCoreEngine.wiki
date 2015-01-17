@@ -7,7 +7,8 @@
 ---
 
 ## Structure:
-* [Data Transfer to/from Clients](https://github.com/jurlaub/StarsCoreEngine/wiki/DataTransfer)
+* [Data Transfer to/from Clients](https://github.com/jurlaub/StarsCoreEngine/wiki/DataTransfer)   
+* [.x File Structure](https://github.com/jurlaub/StarsCoreEngine/wiki/XFile)  
 * [Order Of Events](https://github.com/jurlaub/StarsCoreEngine/wiki/OrderOfEvents)
   * [Battle Board](https://github.com/jurlaub/StarsCoreEngine/wiki/Battle)
 * [Command Line Options](https://github.com/jurlaub/StarsCoreEngine/wiki/CommandLine)

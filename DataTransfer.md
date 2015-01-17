@@ -21,10 +21,3 @@ This page should capture the thoughts related to transferring game data between 
   * Battle Object should define 'ship stack token names' separate from the players fleet
   * The Battle object can then record the battle state by round for each object.
 
-## .x file => from Client to StarsCoreEngine
-* The .x file should only contain orders and any in-game messages.
-* While the user will generate game actions somewhat arbitrarily, the game needs to generate the activities according to the Order of Events. 
-  * I think this means that each player action must be ordered - sequentially. 
-  * and roughly grouped according to the Order of Events.
-  * So if a user Waypoint 0 loads 50kt colonist to FleetID ###, does a bunch of other activities, and then changes the number of colonists to 25kt loaded -> When the game generates, it will first load 50kt, then change to 25kt colonists. 
-  

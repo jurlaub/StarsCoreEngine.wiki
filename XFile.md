@@ -8,7 +8,7 @@
 
 ## Contents:
 
-x-file is specified in game_xfile.py in the method xfile_TEMPLATE().
+x-file is specified in **game_xfile.py** in the method **xfile_TEMPLATE()**.
 Referencing the file and method or calling the method will return an example JSON object with defined methods.
 
 

@@ -29,9 +29,9 @@ This list seems more actionable:
 1. [x] Game files and Player turn files only updated 1x at end of n turns. (upper bound? turn safety?)
 1. [x] Capture Tech tree from game start
 1. [x] Capture game tech tree variation 
-  1. [x] (custom tech tree option - saved in JSON file) 
+  1. [x] custom tech tree option - saved in JSON file 
   1. [x] combine any customization with tech tree  
-1. [x] .xy file captures tech tree (standard or custom)  
+1. [x] .xy file captures tech tree -standard or custom -
 1. [x] Defined Research Object and structure - Rough 'skeleton'  
 1. [x] Defined ProductionQ structure - Rough 'skeleton'  
 1. [x] Cleaning up Player object     

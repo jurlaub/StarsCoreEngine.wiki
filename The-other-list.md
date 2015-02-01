@@ -34,14 +34,38 @@ This list seems more actionable:
 1. [x] .xy file captures tech tree (standard or custom)  
 1. [x] Defined Research Object and structure - Rough 'skeleton'  
 1. [x] Defined ProductionQ structure - Rough 'skeleton'  
-1. [x] Cleaning up Player object  
+1. [x] Cleaning up Player object     
+  
+---   
 
 1. **(ju currently working on)** Flow from .x file ShipDesign => generates a new ShipDesign object => creating a token object and generating a fleet; the same flow except source from the game start template
 1. **(on deck)** generate generic starting fleet
   1. **(on deck)**fleet Unique Identifier (globally unique) that can simply identify fleet owner
   1. starting fleet objects for player in standard template
-1. generate fleet movement by year
+1. ProductionQ 
+  * xfile orders  
+  * que behaves as expected  
+  * produces ship token as expected
+  * ship token added appropriately ( call fleet or token method)
+  * (other items that are produced will be addressed later)
+1. Token/Fleets  
+  * Unique Identifier
+  * update location in universe
+  * update fleet/token values
+  * ship added to token (token and fleet values updated)
+  * ship removed from token (token and fleet values updated)
+  * token is added to fleet (fleet values updated)
+  * token is removed from fleet (fleet values updated)
+  * Calculate fleet mass
+  * (plumb in) cloaking update
+  * xfile orders
+  * file structure
+  * fleet movement  
 
+
+---  
+
+1. generate fleet movement by year  
 1. [x] Player starting tech levels based on race/game startup file
 1. Player tech research by year setting 
 1. Player tech research gain by year 

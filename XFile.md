@@ -12,8 +12,13 @@ x-file is specified in **game_xfile.py** in the method **xfile_TEMPLATE()**.
 Referencing the file and method or calling the method will return an example JSON object with defined methods.
 
 
+***  
 
-***
+## StarsCoreEngine Assumptions  
+* ProductionQ assumes that the entries in a colony's ProductionQ file are valid. mFile will provide a comprehensive ValidProductionItems list. Client has responsibility to 'filter' ValidProductionItems list. (i.e. follow the ship mass build limitations of the star dock; AR cannot build Planetary Installations )
+
+
+***  
 
 ## .x file => from Client to StarsCoreEngine
 * The .x file should only contain orders and any in-game messages.
@@ -21,4 +26,4 @@ Referencing the file and method or calling the method will return an example JSO
   * I think this means that each player action must be ordered - sequentially. 
   * and roughly grouped according to the Order of Events.
   * So if a user Waypoint 0 loads 50kt colonist to FleetID ###, does a bunch of other activities, and then changes the number of colonists to 25kt loaded -> When the game generates, it will first load 50kt, then change to 25kt colonists. 
-  
+

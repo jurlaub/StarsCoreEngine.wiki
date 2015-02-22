@@ -38,16 +38,19 @@ This list seems more actionable:
   
 ---   
 
-1. **(ju currently working on)** Flow from .x file ShipDesign => generates a new ShipDesign object => creating a token object and generating a fleet; the same flow except source from the game start template
-1. **(on deck)** generate generic starting fleet
-  1. **(on deck)**fleet Unique Identifier (globally unique) that can simply identify fleet owner
-  1. starting fleet objects for player in standard template
-1. ProductionQ 
-  * xfile orders  
+
+1. **(ju currently working on)** ProductionQ  
+  * [x] xfile orders 
+  * ProductionQ addToQueue AND-OR xfileDataToQueue  
   * que behaves as expected  
   * produces ship token as expected
   * ship token added appropriately ( call fleet or token method)
   * (other items that are produced will be addressed later)
+1.  **(on deck)** Flow from .x file ShipDesign => generates a new ShipDesign object => creating a token object and generating a fleet; the same flow except source from the game start template
+1. **(on deck)** generate generic starting fleet
+  1. **(on deck)**fleet Unique Identifier (globally unique) that can simply identify fleet owner
+  1. starting fleet objects for player in standard template
+
 1. Token/Fleets  
   * Unique Identifier
   * update location in universe

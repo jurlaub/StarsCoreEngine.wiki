@@ -2,9 +2,14 @@
 ## Requirements:  
 * FileName = (gamename).x(player number)  
 * JSON  
-* ProductionQ  
-  * ProductionQ items must have unique id's (i.e. keys)
-  * ProductionQ item "productionID"'s are not changed (productionID's are keys of items that can be produced by player - a composite of items and ship designs keys) 
+* ProductionQ Requirements:   
+  * ProductionQ items must have unique id's (i.e. keys)  
+  * Client is required to provide a unique identifier for each productionQ item per colony  
+  * ProductionQ item "productionID"'s are not changed (productionID's are keys of items that can be produced by player - a composite of items and ship designs keys)   
+  * Client is required to filter production Items producable by a Colony based on colony limitations   
+  * If user modifies the productionOrder, Client needs to submit the entire productionOrder. If anything is missing from the order, it will be deleted from the Q  
+
+
 
 ***
 

@@ -4,7 +4,7 @@
 * JSON  
 * ProductionQ  
   * ProductionQ items must have unique id's (i.e. keys)
-  * ProductionQ item "productionID"'s are not changed (productionID's are keys of items that can be produced by player) 
+  * ProductionQ item "productionID"'s are not changed (productionID's are keys of items that can be produced by player - a composite of items and ship designs keys) 
 
 ***
 

@@ -46,8 +46,8 @@ This list seems more actionable:
   * [x] produces fleet and ship token as expected
   * [x] ship token added appropriately ( call fleet or token method)
   * (other items that are produced will be addressed later)
-1.  [x] Flow from .x file ShipDesign => generates a new ShipDesign object
-1. [x] generate generic starting fleet
+  1. [x] Flow from .x file ShipDesign => generates a new ShipDesign object
+  1. [x] generate generic starting fleet
   1. [x] fleet Unique Identifier (globally unique) that can simply identify fleet owner
   1. starting fleet objects for player in standard template
 

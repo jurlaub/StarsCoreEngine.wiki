@@ -39,21 +39,21 @@ This list seems more actionable:
 ---   
 
 
-1. **(ju currently working on)** ProductionQ  
+1. ProductionQ  
   * [x] xfile orders 
-  * ProductionQ addToQueue AND-OR xfileDataToQueue  
-  * que behaves as expected  
-  * produces ship token as expected
-  * ship token added appropriately ( call fleet or token method)
+  * [x] ProductionQ addToQueue AND-OR xfileDataToQueue  
+  * [x] que behaves as expected  
+  * [x] produces fleet and ship token as expected
+  * [x] ship token added appropriately ( call fleet or token method)
   * (other items that are produced will be addressed later)
-1.  **(on deck)** Flow from .x file ShipDesign => generates a new ShipDesign object => creating a token object and generating a fleet; the same flow except source from the game start template
-1. **(on deck)** generate generic starting fleet
-  1. **(on deck)**fleet Unique Identifier (globally unique) that can simply identify fleet owner
+1.  [x] Flow from .x file ShipDesign => generates a new ShipDesign object
+1. [x] generate generic starting fleet
+  1. [x] fleet Unique Identifier (globally unique) that can simply identify fleet owner
   1. starting fleet objects for player in standard template
 
-1. Token/Fleets  
-  * Unique Identifier
-  * update location in universe
+1. **(ju currently working on)** Token/Fleets  
+  * [x] Unique Identifier
+  * [x] update location in universe
   * update fleet/token values
   * ship added to token (token and fleet values updated)
   * ship removed from token (token and fleet values updated)
@@ -63,7 +63,8 @@ This list seems more actionable:
   * (plumb in) cloaking update
   * xfile orders
   * file structure
-  * fleet movement  
+  * fleet movement - move fleet in universe according to fleet orders
+  * fleet action at a waypoint  
 
 
 ---  

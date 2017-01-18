@@ -16,16 +16,16 @@
   * Player tech level gain through research
 1. Core Fleet 
   * [x] ShipDesign in techTree
-  * Basic Ships Designed from starting Tech tree
-  * Fleet composed of 1 or more constructed ship design - Tokens
+  * [x] Basic Ships Designed from starting Tech tree
+  * [x] Fleet generated and Tokens created
   * Fleet can move through space
-  * Basic Fleet stats 
+  * [x] Basic Fleet stats 
 1. Core Production
   * [x] ProductionQ design 
-  * Production Queues by owning player’s Production enabled space objects
+  * [x] Production Queues by owning player’s Production enabled space objects
   * Planet based production Queues can build planetary items
-  * Production Queues can build ship designs
-  * Production progress based on available resources
+  * [x] Production Queues can build ship designs
+  * [x] Production progress based on available resources
 1. Game Turn Generation and Player Orders
   * [x] Order of Events outline  
   * [x] Game command line orders to generate a turn 
